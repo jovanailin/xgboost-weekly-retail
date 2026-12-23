@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints
+
+# OS / editors
+.DS_Store
+.idea
+.vscode
+
+# The dunnhumby data are not redistributed: download them yourself, see data/README.md
+data/raw/
+data/processed/
+
+# Trained models, and the id of the private model repository
+models/
+.hf_repo

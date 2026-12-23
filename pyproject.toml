@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retailxgb"
+version = "1.0.0"
+description = "Which products will sell next week, and how many: weekly retail forecasting with two XGBoost models, a classifier that gives every store a short list and a regression for the quantity, on the dunnhumby Carbo-Loading data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "pyarrow", "xgboost>=2.0", "scikit-learn", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+hub = ["huggingface_hub"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
